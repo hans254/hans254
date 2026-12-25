@@ -15,6 +15,12 @@ I build web and mobile applications, design the cloud infrastructure they run on
 | Flutter and React Native apps | Infrastructure as code | Network security and monitoring |
 | SQL and NoSQL data design | Observability and reliability | Identity, access and secrets |
 
+## How the three fit together
+
+A reference design for a web platform. Visitors flow through to the data, attacks stop at the edge, and every release is tested and scanned before it reaches the cluster.
+
+<img src="./architecture.svg" width="100%" alt="Animated reference architecture: browser, edge firewall, ingress, Kubernetes cluster, cache and database, with a delivery pipeline and monitoring below" />
+
 ## Full-Stack Engineering
 
 **Front end and mobile**
@@ -62,6 +68,12 @@ I build web and mobile applications, design the cloud infrastructure they run on
   <img alt="pfSense" src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" />
   <img alt="Let's Encrypt" src="https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" />
 </p>
+
+### Defending against MITRE ATT&CK®
+
+<a href="https://attack.mitre.org/matrices/enterprise/"><img src="./attack.svg" width="100%" alt="The 15 MITRE ATT&amp;CK Enterprise tactics, each paired with a defensive control" /></a>
+
+<sub>MITRE ATT&CK® is a registered trademark of The MITRE Corporation. The controls listed are my own summary, not a MITRE publication or endorsement.</sub>
 
 ## Selected projects
 
