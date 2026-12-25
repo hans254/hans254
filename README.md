@@ -4,6 +4,10 @@
 
 I build web and mobile applications, design the cloud infrastructure they run on, and secure both. Working across all three means the person writing the code is also thinking about how it deploys, how it scales and how it could be attacked.
 
+<p>
+  <a href="https://www.linkedin.com/in/hansel-ndemange-360434230/"><img alt="Connect with Hansel Ndemange on LinkedIn" src="https://skillicons.dev/icons?i=linkedin" height="48" /></a>
+</p>
+
 | Full-Stack Engineering | DevOps and Cloud Architecture | Cyber Security |
 | :--- | :--- | :--- |
 | React and TypeScript front ends | Containers and orchestration | Application and API security |
@@ -23,9 +27,12 @@ I build web and mobile applications, design the cloud infrastructure they run on
 
 ## DevOps and Cloud Architecture
 
-**Cloud platforms**
+**Cloud platforms and tooling**
 
-<img alt="AWS, Azure, Google Cloud, Cloudflare, Vercel" src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel&perline=13" />
+<p>
+  <img alt="AWS, Azure, Google Cloud, Cloudflare, Vercel" src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel&perline=13" />
+  <img alt="Azure Bicep" src="https://raw.githubusercontent.com/Azure/bicep/main/docs/images/BicepLogoImage.svg" height="48" />
+</p>
 
 **Infrastructure, delivery and monitoring**
 
